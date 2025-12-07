@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Smart Muslim AI Prompt Book</title>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #0f172a; /* Cyber Dark Blue */
+            --accent: #0ea5e9; /* Tech Blue */
+            --success: #10b981; /* Productivity Green */
+            --bg-body: #f8fafc;
+            --bg-card: #ffffff;
+            --prompt-bg: #1e293b; /* Terminal Black */
+            --prompt-text: #e2e8f0;
+        }
+
+        body {
+            font-family: 'Hind Siliguri', sans-serif;
+            background-color: #e2e8f0; /* Outer background */
+            margin: 0;
+            padding: 20px;
+            color: #334155;
+            line-height: 1.6;
+        }
+
+        /* Mobile Friendly Container */
+        .container {
+            max-width: 550px;
+            margin: 0 auto;
+        }
+
+        .page {
+            background-color: var(--bg-card);
+            padding: 40px 30px;
+            margin-bottom: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            position: relative;
+            overflow: hidden;
+            page-break-after: always;
+        }
+
+        .page:last-child {
+            page-break-after: auto;
+        }
+
+        /* Cover Page */
+        .cover-page {
+            text-align: center;
+            background: linear-gradient(135deg, var(--primary), #1e3a8a);
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            min-height: 600px;
+        }
+
+        .ai-icon {
+            font-size: 5em;
+            margin-bottom: 20px;
+            background: rgba(255,255,255,0.1);
+            width: 120px;
+            height: 120px;
+            line-height: 120px;
+            border-radius: 50%;
+            margin: 0 auto 30px auto;
+            border: 2px solid var(--accent);
+        }
+
+        h1 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 2.5em;
+            margin: 0;
+            line-height: 1.2;
+        }
+
+        .bangla-title {
+            font-size: 1.3em;
+            margin-top: 15px;
+            font-weight: 500;
+            color: var(--accent);
+        }
+
+        .tagline {
+            background: rgba(255,255,255,0.1);
+            padding: 10px 20px;
+            border-radius: 8px;
+            margin-top: 40px;
+            font-size: 0.9em;
+            border: 1px dashed var(--accent);
+        }
+
+        /* Headers */
+        h2 {
+            font-family: 'Poppins', sans-serif;
+            color: var(--primary);
+            border-bottom: 2px solid var(--accent);
+            padding-bottom: 8px;
+            margin-top: 0;
+            display: flex;
+            align-items: center;
+        }
+        
+        .cat-icon { margin-right: 10px; font-size: 1.2em; }
+
+        /* Prompt Box Styling */
+        .prompt-card {
+            margin-bottom: 30px;
+        }
+
+        .use-case {
+            font-weight: 600;
+            color: var(--primary);
+            margin-bottom: 5px;
+            display: block;
+            font-size: 1.1em;
+        }
+
+        .desc {
+            font-size: 0.9em;
+            color: #64748b;
+            margin-bottom: 10px;
+            font-style: italic;
+        }
+
+        .prompt-box {
+            background-color: var(--prompt-bg);
+            color: var(--prompt-text);
+            padding: 15px;
+            border-radius: 6px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.85em;
+            position: relative;
+            border-left: 4px solid var(--success);
+        }
+
+        .copy-badge {
+            position: absolute;
+            top: 0;
+            right: 0;
+            background: rgba(255,255,255,0.1);
+            color: #aaa;
+            font-size: 0.7em;
+            padding: 2px 6px;
+            border-bottom-left-radius: 6px;
+            font-family: sans-serif;
+        }
+
+        .placeholder {
+            color: var(--accent);
+            font-weight: bold;
+        }
+
+        /* Intro Box */
+        .intro-box {
+            background: #eff6ff;
+            border-left: 4px solid var(--primary);
+            padding: 15px;
+            border-radius: 4px;
+            margin-bottom: 20px;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #94a3b8;
+            font-size: 0.8em;
+            border-top: 1px solid #e2e8f0;
+            padding-top: 20px;
+        }
+
+        .social-links a {
+            color: var(--primary);
+            text-decoration: none;
+            margin: 0 5px;
+            font-weight: 600;
+        }
+
+        @media print {
+            body { background: #fff; padding: 0; }
+            .container { max-width: 100%; margin: 0; }
+            .page { box-shadow: none; border: 1px solid #eee; margin-bottom: 0; padding: 40px; }
+            .cover-page { color: white !important; -webkit-print-color-adjust: exact; }
+            .prompt-box { background-color: #1e293b !important; color: #e2e8f0 !important; -webkit-print-color-adjust: exact; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="page cover-page">
+        <div class="ai-icon">🤖</div>
+        <h1>THE SMART MUSLIM<br>AI PROMPT BOOK</h1>
+        <div class="bangla-title">ক্যারিয়ার ও প্রোডাক্টিভিটি হ্যাকস</div>
+        <div style="font-family: 'JetBrains Mono'; font-size: 0.9em; margin-top: 10px;">25+ Copy-Paste Prompts</div>
+        
+        <div class="tagline">"AI-কে ভয় না পেয়ে, তাকে দিয়ে নিজের কাজ করিয়ে নেওয়ার শর্টকাট।"</div>
+        
+        <div style="margin-top: 50px; font-size: 0.9em; opacity: 0.8;">
+            CURATED BY<br>
+            <strong style="font-size: 1.2em;">ইহতিশামুল হক নাঈম</strong><br>
+            AI Engineer & Islamic Scholar
+        </div>
+    </div>
+
+    <div class="page">
+        <h2>👋 ভূমিকা</h2>
+        <div class="intro-box">
+            <strong>কেন এই গাইড?</strong><br>
+            AI বা ChatGPT আপনার চাকরি খাবে না, কিন্তু যে ব্যক্তি AI ব্যবহার করতে জানে—সে আপনার চাকরি নিয়ে নেবে। একজন স্মার্ট মুসলিম হিসেবে প্রযুক্তির সর্বোচ্চ ব্যবহার করা আমাদের দায়িত্ব।
+        </div>
+        
+        <h3 style="margin-top: 30px;">কীভাবে ব্যবহার করবেন?</h3>
+        <ol>
+            <li>নিচের <strong>Black Box</strong> থেকে ইংরেজি প্রম্পটটি কপি করুন।</li>
+            <li>থার্ড ব্র্যাকেট <span style="font-family: monospace; color: var(--accent);">[ ]</span> এর ভেতরের তথ্যগুলো আপনার তথ্য দিয়ে পরিবর্তন করুন।</li>
+            <li>ChatGPT, Claude বা Gemini-তে পেস্ট করুন এবং ম্যাজিক দেখুন!</li>
+        </ol>
+        <p style="font-size: 0.9em; color: #666;">*প্রম্পটগুলো ইংরেজিতে দেওয়া হয়েছে কারণ AI ইংরেজিতে সবচেয়ে ভালো রেজাল্ট দেয়।</p>
+    </div>
+
+    <div class="page">
+        <h2><span class="cat-icon">💼</span> CATEGORY 1: CAREER</h2>
+        
+        <div class="prompt-card">
+            <span class="use-case">01. CV অডিট (Resume Review)</span>
+            <div class="desc">আপনার সিভিকে প্রফেশনালদের মতো সাজাতে এটি ব্যবহার করুন।</div>
+            <div class="prompt-box">
+                <span class="copy-badge">COPY</span>
+                "Act as a professional career coach. Review my resume (paste below) and suggest 3 specific improvements to make it stand out for a <span class="placeholder">[Job Role]</span> position. Focus on action verbs and quantifiable results."
+            </div>
+        </div>
+
+        <div class="prompt-card">
+            <span class="use-case">02. ইন্টারভিউ প্রস্তুতি (Mock Interview)</span>
+            <div class="desc">ইন্টারভিউ বোর্ডে নার্ভাস না হতে চাইলে আগে থেকেই প্র্যাকটিস করুন।</div>
+            <div class="prompt-box">
+                <span class="copy-badge">COPY</span>
+                "I have an interview for <span class="placeholder">[Job Title]</span> at <span class="placeholder">[Company Name]</span>. Simulate a mock interview with me. Ask me one tough question at a time and wait for my answer, then give feedback on how to improve it."
+            </div>
+        </div>
+    </div>
+
+    <div class="page">
+        <h2><span class="cat-icon">🕌</span> CATEGORY 2: PRODUCTIVITY</h2>
+        
+        <div class="prompt-card">
+            <span class="use-case">03. নামাজ ও কাজের রুটিন (Sunnah Schedule)</span>
+            <div class="desc">নামাজের সময়কে ব্রেক হিসেবে ব্যবহার করে প্রোডাক্টিভিটি বাড়ান।</div>
+            <div class="prompt-box">
+                <span class="copy-badge">COPY</span>
+                "Create a daily productivity schedule for a <span class="placeholder">[Your Profession]</span>. Incorporate the 5 daily prayer times for <span class="placeholder">[Your City]</span> as primary breaks. Use the 'Pomodoro technique' around these prayer times for deep work blocks to maximize spiritual and worldly efficiency."
+            </div>
+        </div>
+
+        <div class="prompt-card">
+            <span class="use-case">04. কঠিন কনসেপ্ট বোঝা (Feynman Technique)</span>
+            <div class="desc">যেকোনো কঠিন বিষয় সহজে শিখতে।</div>
+            <div class="prompt-box">
+                <span class="copy-badge">COPY</span>
+                "Explain <span class="placeholder">[Complex Topic, e.g., Blockchain/Tafseer principle]</span> to me like I am a 12-year-old. Use real-life analogies and simple language to make it easy to remember."
+            </div>
+        </div>
+    </div>
+
+    <div class="page">
+        <h2><span class="cat-icon">📧</span> CATEGORY 3: COMMUNICATION</h2>
+        
+        <div class="prompt-card">
+            <span class="use-case">05. প্রফেশনাল 'না' বলা (Polite Decline)</span>
+            <div class="desc">সম্পর্ক নষ্ট না করে কীভাবে কাজের চাপ বা অফার ফেরাবেন।</div>
+            <div class="prompt-box">
+                <span class="copy-badge">COPY</span>
+                "Write a polite but firm email declining a project request because I am currently overloaded. Maintain a professional tone, express gratitude for the offer, and suggest revisiting it next month."
+            </div>
+        </div>
+
+        <div class="prompt-card">
+            <span class="use-case">06. স্যালারি নেগোসিয়েশন (Get Paid More)</span>
+            <div class="desc">নিজের যোগ্যতা অনুযায়ী বেতন চাইতে লজ্জা পাবেন না।</div>
+            <div class="prompt-box">
+                <span class="copy-badge">COPY</span>
+                "Draft a script to negotiate a higher salary for a new job offer. I have <span class="placeholder">[Number]</span> years of experience and bring <span class="placeholder">[Key Skill]</span> to the table. Keep the tone confident, respectful, and professional."
+            </div>
+        </div>
+
+        <div class="footer">
+            <div style="font-weight: bold; color: var(--primary);">ইহতিশামুল হক নাঈম</div>
+            <div>AI Engineer & Islamic Scholar</div>
+            <div class="social-links" style="margin-top: 10px;">
+                <a href="https://www.facebook.com/naeemazhar2" target="_blank">Facebook</a> • 
+                <a href="https://www.youtube.com/@IHTISHAMUL" target="_blank">YouTube</a>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
